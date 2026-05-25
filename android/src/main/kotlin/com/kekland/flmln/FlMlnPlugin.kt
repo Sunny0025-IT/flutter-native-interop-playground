@@ -6,7 +6,7 @@ import io.flutter.plugin.common.MethodChannel
 import io.flutter.plugin.common.MethodChannel.MethodCallHandler
 import io.flutter.plugin.common.MethodChannel.Result
 
-import com.mapvina.android.MapVina
+import io.github.mapvina.android.MapVina
 
 import android.util.Log
 

@@ -414,8 +414,8 @@
         },
         "custom": {
           "js": "3.4.0",
-          "ios": "https://github.com/mapvina/mapvina-native/issues/2783",
-          "android": "https://github.com/mapvina/mapvina-native/issues/2783"
+          "ios": "https://github.io/github/mapvina/mapvina-native/issues/2783",
+          "android": "https://github.io/github/mapvina/mapvina-native/issues/2783"
         }
       }
     },
@@ -426,8 +426,8 @@
       "sdk-support": {
         "basic functionality": {
           "js": "3.4.0",
-          "ios": "https://github.com/mapvina/mapvina-native/issues/2783",
-          "android": "https://github.com/mapvina/mapvina-native/issues/2783"
+          "ios": "https://github.io/github/mapvina/mapvina-native/issues/2783",
+          "android": "https://github.io/github/mapvina/mapvina-native/issues/2783"
         }
       }
     },
@@ -438,8 +438,8 @@
       "sdk-support": {
         "basic functionality": {
           "js": "3.4.0",
-          "ios": "https://github.com/mapvina/mapvina-native/issues/2783",
-          "android": "https://github.com/mapvina/mapvina-native/issues/2783"
+          "ios": "https://github.io/github/mapvina/mapvina-native/issues/2783",
+          "android": "https://github.io/github/mapvina/mapvina-native/issues/2783"
         }
       }
     },
@@ -450,8 +450,8 @@
       "sdk-support": {
         "basic functionality": {
           "js": "3.4.0",
-          "ios": "https://github.com/mapvina/mapvina-native/issues/2358",
-          "android": "https://github.com/mapvina/mapvina-native/issues/2783"
+          "ios": "https://github.io/github/mapvina/mapvina-native/issues/2358",
+          "android": "https://github.io/github/mapvina/mapvina-native/issues/2783"
         }
       }
     },   
@@ -462,8 +462,8 @@
       "sdk-support": {
         "basic functionality": {
           "js": "3.4.0",
-          "ios": "https://github.com/mapvina/mapvina-native/issues/2783",
-          "android": "https://github.com/mapvina/mapvina-native/issues/2783"
+          "ios": "https://github.io/github/mapvina/mapvina-native/issues/2783",
+          "android": "https://github.io/github/mapvina/mapvina-native/issues/2783"
         }
       }
     },    
@@ -528,7 +528,7 @@
     "cluster": {
       "type": "boolean",
       "default": false,
-      "doc": "If the data is a collection of point features, setting this to true clusters the points by radius into groups. Cluster groups become new `Point` features in the source with additional properties:\n\n * `cluster` Is `true` if the point is a cluster \n\n * `cluster_id` A unique id for the cluster to be used in conjunction with the [cluster inspection methods](https://mapvina.com/mapvina-gl-js/docs/API/classes/GeoJSONSource/#getclusterexpansionzoom)\n\n * `point_count` Number of original points grouped into this cluster\n\n * `point_count_abbreviated` An abbreviated point count"
+      "doc": "If the data is a collection of point features, setting this to true clusters the points by radius into groups. Cluster groups become new `Point` features in the source with additional properties:\n\n * `cluster` Is `true` if the point is a cluster \n\n * `cluster_id` A unique id for the cluster to be used in conjunction with the [cluster inspection methods](https://mapvina.io/github/mapvina-gl-js/docs/API/classes/GeoJSONSource/#getclusterexpansionzoom)\n\n * `point_count` Number of original points grouped into this cluster\n\n * `point_count_abbreviated` An abbreviated point count"
     },
     "clusterRadius": {
       "type": "number",
@@ -1280,8 +1280,8 @@
       "sdk-support": {
         "basic functionality": {
           "js": "2.1.0",
-          "android": "https://github.com/mapvina/mapvina-native/issues/251",
-          "ios": "https://github.com/mapvina/mapvina-native/issues/251"
+          "android": "https://github.io/github/mapvina/mapvina-native/issues/251",
+          "ios": "https://github.io/github/mapvina/mapvina-native/issues/251"
         }
       },
       "expression": {
@@ -1556,8 +1556,8 @@
         },
         "data-driven styling": {
           "js": "2.2.0",
-          "android": "https://github.com/mapvina/mapvina-native/issues/2754",
-          "ios": "https://github.com/mapvina/mapvina-native/issues/2754"
+          "android": "https://github.io/github/mapvina/mapvina-native/issues/2754",
+          "ios": "https://github.io/github/mapvina/mapvina-native/issues/2754"
         }
       },
       "expression": {
@@ -1795,8 +1795,8 @@
         },
         "`viewport-glyph` value": {
           "js": "2.1.8",
-          "android": "https://github.com/mapvina/mapvina-native/issues/250",
-          "ios": "https://github.com/mapvina/mapvina-native/issues/250"
+          "android": "https://github.io/github/mapvina/mapvina-native/issues/250",
+          "ios": "https://github.io/github/mapvina/mapvina-native/issues/250"
         }
       },
       "expression": {
@@ -2123,13 +2123,13 @@
       "sdk-support": {
         "basic functionality": {
           "js": "3.3.0",
-          "ios": "https://github.com/mapvina/mapvina-native/issues/2358",
-          "android": "https://github.com/mapvina/mapvina-native/issues/2358"
+          "ios": "https://github.io/github/mapvina/mapvina-native/issues/2358",
+          "android": "https://github.io/github/mapvina/mapvina-native/issues/2358"
         },
         "data-driven styling": {
           "js": "3.3.0",
-          "ios": "https://github.com/mapvina/mapvina-native/issues/2358",
-          "android": "https://github.com/mapvina/mapvina-native/issues/2358"
+          "ios": "https://github.io/github/mapvina/mapvina-native/issues/2358",
+          "android": "https://github.io/github/mapvina/mapvina-native/issues/2358"
         }
       },
       "expression": {
@@ -2471,8 +2471,8 @@
       "sdk-support": {
         "basic functionality": {
           "js": "2.1.0",
-          "android": "https://github.com/mapvina/mapvina-native/issues/251",
-          "ios": "https://github.com/mapvina/mapvina-native/issues/251"
+          "android": "https://github.io/github/mapvina/mapvina-native/issues/251",
+          "ios": "https://github.io/github/mapvina/mapvina-native/issues/251"
         }
       },
       "expression": {
@@ -2745,7 +2745,7 @@
     "type": "enum",
     "values": {
       "let": {
-        "doc": "Binds expressions to named variables, which can then be referenced in the result expression using `[\"var\", \"variable_name\"]`.\n\n - [Visualize population density](https://mapvina.com/mapvina-gl-js/docs/examples/visualize-population-density/)",
+        "doc": "Binds expressions to named variables, which can then be referenced in the result expression using `[\"var\", \"variable_name\"]`.\n\n - [Visualize population density](https://mapvina.io/github/mapvina-gl-js/docs/examples/visualize-population-density/)",
         "example": {
           "syntax": {
             "method": ["string", "value", "expression"],
@@ -2763,7 +2763,7 @@
         }
       },
       "var": {
-        "doc": "References variable bound using `let`.\n\n - [Visualize population density](https://mapvina.com/mapvina-gl-js/docs/examples/visualize-population-density/)",
+        "doc": "References variable bound using `let`.\n\n - [Visualize population density](https://mapvina.io/github/mapvina-gl-js/docs/examples/visualize-population-density/)",
         "example": {
           "syntax": {
             "method": ["string"],
@@ -2781,7 +2781,7 @@
         }
       },
       "literal": {
-        "doc": "Provides a literal array or object value.\n\n - [Display and style rich text labels](https://mapvina.com/mapvina-gl-js/docs/examples/display-and-style-rich-text-labels/)",
+        "doc": "Provides a literal array or object value.\n\n - [Display and style rich text labels](https://mapvina.io/github/mapvina-gl-js/docs/examples/display-and-style-rich-text-labels/)",
         "example": {
           "syntax": {
             "method": ["JSON object or array"],
@@ -2835,7 +2835,7 @@
         }
       },
       "in": {
-        "doc": "Determines whether an item exists in an array or a substring exists in a string.\n\n - [Measure distances](https://mapvina.com/mapvina-gl-js/docs/examples/measure/)",
+        "doc": "Determines whether an item exists in an array or a substring exists in a string.\n\n - [Measure distances](https://mapvina.io/github/mapvina-gl-js/docs/examples/measure/)",
         "example": {
           "syntax": {
             "method": ["value", "value"],
@@ -2889,7 +2889,7 @@
         }
       },
       "case": {
-        "doc": "Selects the first output whose corresponding test condition evaluates to true, or the fallback value otherwise.\n\n - [Create a hover effect](https://mapvina.com/mapvina-gl-js/docs/examples/hover-styles/)\n\n - [Display HTML clusters with custom properties](https://mapvina.com/mapvina-gl-js/docs/examples/cluster-html/)",
+        "doc": "Selects the first output whose corresponding test condition evaluates to true, or the fallback value otherwise.\n\n - [Create a hover effect](https://mapvina.io/github/mapvina-gl-js/docs/examples/hover-styles/)\n\n - [Display HTML clusters with custom properties](https://mapvina.io/github/mapvina-gl-js/docs/examples/cluster-html/)",
         "example": {
           "syntax": {
             "method": ["value", "value", "...", "fallback: value"],
@@ -2925,7 +2925,7 @@
         }
       },
       "coalesce": {
-        "doc": "Evaluates each expression in turn until the first non-null value is obtained, and returns that value.\n\n - [Use a fallback image](https://mapvina.com/mapvina-gl-js/docs/examples/fallback-image/)",
+        "doc": "Evaluates each expression in turn until the first non-null value is obtained, and returns that value.\n\n - [Use a fallback image](https://mapvina.io/github/mapvina-gl-js/docs/examples/fallback-image/)",
         "example": {
           "syntax": {
             "method": ["coalesce", "value", "fallback"],
@@ -2943,7 +2943,7 @@
         }
       },
       "step": {
-        "doc": "Produces discrete, stepped results by evaluating a piecewise-constant function defined by pairs of input and output values (\"stops\"). The `input` may be any numeric expression (e.g., `[\"get\", \"population\"]`). Stop inputs must be numeric literals in strictly ascending order. Returns the output value of the stop just less than the input, or the first output if the input is less than the first stop.\n\n - [Create and style clusters](https://mapvina.com/mapvina-gl-js/docs/examples/cluster/)",
+        "doc": "Produces discrete, stepped results by evaluating a piecewise-constant function defined by pairs of input and output values (\"stops\"). The `input` may be any numeric expression (e.g., `[\"get\", \"population\"]`). Stop inputs must be numeric literals in strictly ascending order. Returns the output value of the stop just less than the input, or the first output if the input is less than the first stop.\n\n - [Create and style clusters](https://mapvina.io/github/mapvina-gl-js/docs/examples/cluster/)",
         "example": {
           "syntax": {
             "method": ["step", "number", "number", "number", "..."],
@@ -2961,7 +2961,7 @@
         }
       },
       "interpolate": {
-        "doc": "Produces continuous, smooth results by interpolating between pairs of input and output values (\"stops\"). The `input` may be any numeric expression (e.g., `[\"get\", \"population\"]`). Stop inputs must be numeric literals in strictly ascending order. The output type must be `number`, `array<number>`, or `color`.\n\nInterpolation types:\n\n- `[\"linear\"]`, or an expression returning one of those types: Interpolates linearly between the pair of stops just less than and just greater than the input.\n\n- `[\"exponential\", base]`: Interpolates exponentially between the stops just less than and just greater than the input. `base` controls the rate at which the output increases: higher values make the output increase more towards the high end of the range. With values close to 1 the output increases linearly.\n\n- `[\"cubic-bezier\", x1, y1, x2, y2]`: Interpolates using the cubic bezier curve defined by the given control points.\n\n - [Animate map camera around a point](https://mapvina.com/mapvina-gl-js/docs/examples/animate-camera-around-point/)\n\n - [Change building color based on zoom level](https://mapvina.com/mapvina-gl-js/docs/examples/change-building-color-based-on-zoom-level/)\n\n - [Create a heatmap layer](https://mapvina.com/mapvina-gl-js/docs/examples/heatmap-layer/)\n\n - [Visualize population density](https://mapvina.com/mapvina-gl-js/docs/examples/visualize-population-density/)",
+        "doc": "Produces continuous, smooth results by interpolating between pairs of input and output values (\"stops\"). The `input` may be any numeric expression (e.g., `[\"get\", \"population\"]`). Stop inputs must be numeric literals in strictly ascending order. The output type must be `number`, `array<number>`, or `color`.\n\nInterpolation types:\n\n- `[\"linear\"]`, or an expression returning one of those types: Interpolates linearly between the pair of stops just less than and just greater than the input.\n\n- `[\"exponential\", base]`: Interpolates exponentially between the stops just less than and just greater than the input. `base` controls the rate at which the output increases: higher values make the output increase more towards the high end of the range. With values close to 1 the output increases linearly.\n\n- `[\"cubic-bezier\", x1, y1, x2, y2]`: Interpolates using the cubic bezier curve defined by the given control points.\n\n - [Animate map camera around a point](https://mapvina.io/github/mapvina-gl-js/docs/examples/animate-camera-around-point/)\n\n - [Change building color based on zoom level](https://mapvina.io/github/mapvina-gl-js/docs/examples/change-building-color-based-on-zoom-level/)\n\n - [Create a heatmap layer](https://mapvina.io/github/mapvina-gl-js/docs/examples/heatmap-layer/)\n\n - [Visualize population density](https://mapvina.io/github/mapvina-gl-js/docs/examples/visualize-population-density/)",
         "example": {
           "syntax": {
             "method": ["[\"linear\"] | [\"exponential\", base] | [\"cubic-bezier\", x1, y1, x2, y2]", "number", "number", "number", "..."],
@@ -2991,8 +2991,8 @@
         "sdk-support": {
           "basic functionality": {
             "js": "0.49.0",
-            "ios": "https://github.com/mapvina/mapvina-native/issues/2784",
-            "android": "https://github.com/mapvina/mapvina-native/issues/2784"
+            "ios": "https://github.io/github/mapvina/mapvina-native/issues/2784",
+            "android": "https://github.io/github/mapvina/mapvina-native/issues/2784"
           }
         }
       },
@@ -3009,8 +3009,8 @@
         "sdk-support": {
           "basic functionality": {
             "js": "0.49.0",
-            "ios": "https://github.com/mapvina/mapvina-native/issues/2784",
-            "android": "https://github.com/mapvina/mapvina-native/issues/2784"
+            "ios": "https://github.io/github/mapvina/mapvina-native/issues/2784",
+            "android": "https://github.io/github/mapvina/mapvina-native/issues/2784"
           }
         }
       },
@@ -3123,7 +3123,7 @@
         }
       },
       "boolean": {
-        "doc": "Asserts that the input value is a boolean. If multiple values are provided, each one is evaluated in order until a boolean is obtained. If none of the inputs are booleans, the expression is an error.\n\n - [Create a hover effect](https://mapvina.com/mapvina-gl-js/docs/examples/hover-styles/)",
+        "doc": "Asserts that the input value is a boolean. If multiple values are provided, each one is evaluated in order until a boolean is obtained. If none of the inputs are booleans, the expression is an error.\n\n - [Create a hover effect](https://mapvina.io/github/mapvina-gl-js/docs/examples/hover-styles/)",
         "example": {
           "syntax": {
             "method": ["value", "fallback: value", "fallback: value", "..."],
@@ -3177,7 +3177,7 @@
         }
       },
       "format": {
-        "doc": "Returns a `formatted` string for displaying mixed-format text in the `text-field` property. The input may contain a string literal or expression, including an [`'image'`](#image) expression. Strings may be followed by a style override object that supports the following properties:\n\n- `\"text-font\"`: Overrides the font stack specified by the root layout property.\n\n- `\"text-color\"`: Overrides the color specified by the root paint property.\n\n- `\"font-scale\"`: Applies a scaling factor on `text-size` as specified by the root layout property.\n\n - [Change the case of labels](https://mapvina.com/mapvina-gl-js/docs/examples/change-case-of-labels/)\n\n - [Display and style rich text labels](https://mapvina.com/mapvina-gl-js/docs/examples/display-and-style-rich-text-labels/)",
+        "doc": "Returns a `formatted` string for displaying mixed-format text in the `text-field` property. The input may contain a string literal or expression, including an [`'image'`](#image) expression. Strings may be followed by a style override object that supports the following properties:\n\n- `\"text-font\"`: Overrides the font stack specified by the root layout property.\n\n- `\"text-color\"`: Overrides the color specified by the root paint property.\n\n- `\"font-scale\"`: Applies a scaling factor on `text-size` as specified by the root layout property.\n\n - [Change the case of labels](https://mapvina.io/github/mapvina-gl-js/docs/examples/change-case-of-labels/)\n\n - [Display and style rich text labels](https://mapvina.io/github/mapvina-gl-js/docs/examples/display-and-style-rich-text-labels/)",
         "example": {
           "syntax": {
             "method": ["value", "{ \"text-font\": string, \"text-color\": color, \"font-scale\": number }", "..."],
@@ -3215,7 +3215,7 @@
         }
       },
       "image": {
-        "doc": "Returns an `image` type for use in `icon-image`, `*-pattern` entries and as a section in the `format` expression. If set, the `image` argument will check that the requested image exists in the style and will return either the resolved image name or `null`, depending on whether or not the image is currently in the style. This validation process is synchronous and requires the image to have been added to the style before requesting it in the `image` argument.\n\n - [Use a fallback image](https://mapvina.com/mapvina-gl-js/docs/examples/fallback-image/)",
+        "doc": "Returns an `image` type for use in `icon-image`, `*-pattern` entries and as a section in the `format` expression. If set, the `image` argument will check that the requested image exists in the style and will return either the resolved image name or `null`, depending on whether or not the image is currently in the style. This validation process is synchronous and requires the image to have been added to the style before requesting it in the `image` argument.\n\n - [Use a fallback image](https://mapvina.io/github/mapvina-gl-js/docs/examples/fallback-image/)",
         "example": {
           "syntax": {
             "method": ["value"],
@@ -3233,7 +3233,7 @@
         }
       },
       "number-format": {
-        "doc": "Converts the input number into a string representation using the providing formatting rules. If set, the `locale` argument specifies the locale to use, as a BCP 47 language tag. If set, the `currency` argument specifies an ISO 4217 code to use for currency-style formatting. If set, the `min-fraction-digits` and `max-fraction-digits` arguments specify the minimum and maximum number of fractional digits to include.\n\n - [Display HTML clusters with custom properties](https://mapvina.com/mapvina-gl-js/docs/examples/cluster-html/)",
+        "doc": "Converts the input number into a string representation using the providing formatting rules. If set, the `locale` argument specifies the locale to use, as a BCP 47 language tag. If set, the `currency` argument specifies an ISO 4217 code to use for currency-style formatting. If set, the `min-fraction-digits` and `max-fraction-digits` arguments specify the minimum and maximum number of fractional digits to include.\n\n - [Display HTML clusters with custom properties](https://mapvina.io/github/mapvina-gl-js/docs/examples/cluster-html/)",
         "example": {
           "syntax": {
             "method": ["number", "{ \"locale\": string, \"currency\": string, \"min-fraction-digits\": number, \"max-fraction-digits\": number }"],
@@ -3251,7 +3251,7 @@
         }
       },
       "to-string": {
-        "doc": "Converts the input value to a string. If the input is `null`, the result is `\"\"`. If the input is a boolean, the result is `\"true\"` or `\"false\"`. If the input is a number, it is converted to a string as specified by the [\"NumberToString\" algorithm](https://tc39.github.io/ecma262/#sec-tostring-applied-to-the-number-type) of the ECMAScript Language Specification. If the input is a color, it is converted to a string of the form `\"rgba(r,g,b,a)\"`, where `r`, `g`, and `b` are numerals ranging from 0 to 255, and `a` ranges from 0 to 1. Otherwise, the input is converted to a string in the format specified by the [`JSON.stringify`](https://tc39.github.io/ecma262/#sec-json.stringify) function of the ECMAScript Language Specification.\n\n - [Create a time slider](https://mapvina.com/mapvina-gl-js/docs/examples/timeline-animation/)",
+        "doc": "Converts the input value to a string. If the input is `null`, the result is `\"\"`. If the input is a boolean, the result is `\"true\"` or `\"false\"`. If the input is a number, it is converted to a string as specified by the [\"NumberToString\" algorithm](https://tc39.github.io/ecma262/#sec-tostring-applied-to-the-number-type) of the ECMAScript Language Specification. If the input is a color, it is converted to a string of the form `\"rgba(r,g,b,a)\"`, where `r`, `g`, and `b` are numerals ranging from 0 to 255, and `a` ranges from 0 to 1. Otherwise, the input is converted to a string in the format specified by the [`JSON.stringify`](https://tc39.github.io/ecma262/#sec-json.stringify) function of the ECMAScript Language Specification.\n\n - [Create a time slider](https://mapvina.io/github/mapvina-gl-js/docs/examples/timeline-animation/)",
         "example": {
           "syntax": {
             "method": ["value"],
@@ -3323,7 +3323,7 @@
         }
       },
       "to-color": {
-        "doc": "Converts the input value to a color. If multiple values are provided, each one is evaluated in order until the first successful conversion is obtained. If none of the inputs can be converted, the expression is an error.\n\n - [Visualize population density](https://mapvina.com/mapvina-gl-js/docs/examples/visualize-population-density/)",
+        "doc": "Converts the input value to a color. If multiple values are provided, each one is evaluated in order until the first successful conversion is obtained. If none of the inputs can be converted, the expression is an error.\n\n - [Visualize population density](https://mapvina.io/github/mapvina-gl-js/docs/examples/visualize-population-density/)",
         "example": {
           "syntax": {
             "method": ["value", "fallback: value", "fallback: value", "..."],
@@ -3377,7 +3377,7 @@
         }
       },
       "get": {
-        "doc": "Retrieves a property value from the current feature's properties, or from another object if a second argument is provided. Returns null if the requested property is missing.\n\n - [Change the case of labels](https://mapvina.com/mapvina-gl-js/docs/examples/change-case-of-labels/)\n\n - [Display HTML clusters with custom properties](https://mapvina.com/mapvina-gl-js/docs/examples/cluster-html/)\n\n - [Extrude polygons for 3D indoor mapping](https://mapvina.com/mapvina-gl-js/docs/examples/3d-extrusion-floorplan/)",
+        "doc": "Retrieves a property value from the current feature's properties, or from another object if a second argument is provided. Returns null if the requested property is missing.\n\n - [Change the case of labels](https://mapvina.io/github/mapvina-gl-js/docs/examples/change-case-of-labels/)\n\n - [Display HTML clusters with custom properties](https://mapvina.io/github/mapvina-gl-js/docs/examples/cluster-html/)\n\n - [Extrude polygons for 3D indoor mapping](https://mapvina.io/github/mapvina-gl-js/docs/examples/3d-extrusion-floorplan/)",
         "example": {
           "syntax": {
             "method": ["string"],
@@ -3395,7 +3395,7 @@
         }
       },
       "has": {
-        "doc": "Tests for the presence of an property value in the current feature's properties, or from another object if a second argument is provided.\n\n - [Create and style clusters](https://mapvina.com/mapvina-gl-js/docs/examples/cluster/)",
+        "doc": "Tests for the presence of an property value in the current feature's properties, or from another object if a second argument is provided.\n\n - [Create and style clusters](https://mapvina.io/github/mapvina-gl-js/docs/examples/cluster/)",
         "example": {
           "syntax": {
             "method": ["string"],
@@ -3449,7 +3449,7 @@
         }
       },
       "feature-state": {
-        "doc": "Retrieves a property value from the current feature's state. Returns null if the requested property is not present on the feature's state. A feature's state is not part of the GeoJSON or vector tile data, and must be set programmatically on each feature. When `source.promoteId` is not provided, features are identified by their `id` attribute, which must be an integer or a string that can be cast to an integer. When `source.promoteId` is provided, features are identified by their `promoteId` property, which may be a number, string, or any primitive data type. Note that [\"feature-state\"] can only be used with paint properties that support data-driven styling.\n\n - [Create a hover effect](https://mapvina.com/mapvina-gl-js/docs/examples/hover-styles/)",
+        "doc": "Retrieves a property value from the current feature's state. Returns null if the requested property is not present on the feature's state. A feature's state is not part of the GeoJSON or vector tile data, and must be set programmatically on each feature. When `source.promoteId` is not provided, features are identified by their `id` attribute, which must be an integer or a string that can be cast to an integer. When `source.promoteId` is provided, features are identified by their `promoteId` property, which may be a number, string, or any primitive data type. Note that [\"feature-state\"] can only be used with paint properties that support data-driven styling.\n\n - [Create a hover effect](https://mapvina.io/github/mapvina-gl-js/docs/examples/hover-styles/)",
         "example": {
           "syntax": {
             "method": ["string"],
@@ -3461,8 +3461,8 @@
         "sdk-support": {
           "basic functionality": {
             "js": "0.46.0",
-            "ios": "https://github.com/mapvina/mapvina-native/issues/1698",
-            "android": "https://github.com/mapvina/mapvina-native/issues/1698"
+            "ios": "https://github.io/github/mapvina/mapvina-native/issues/1698",
+            "android": "https://github.io/github/mapvina/mapvina-native/issues/1698"
           }
         }
       },
@@ -3629,7 +3629,7 @@
         }
       },
       "/": {
-        "doc": "Returns the result of floating point division of the first input by the second.\n\n - [Visualize population density](https://mapvina.com/mapvina-gl-js/docs/examples/visualize-population-density/)",
+        "doc": "Returns the result of floating point division of the first input by the second.\n\n - [Visualize population density](https://mapvina.io/github/mapvina-gl-js/docs/examples/visualize-population-density/)",
         "example": {
           "syntax": {
             "method": ["number", "number"],
@@ -3989,7 +3989,7 @@
         }
       },
       "==": {
-        "doc": "Returns `true` if the input values are equal, `false` otherwise. The comparison is strictly typed: values of different runtime types are always considered unequal. Cases where the types are known to be different at parse time are considered invalid and will produce a parse error. Accepts an optional `collator` argument to control locale-dependent string comparisons.\n\n - [Add multiple geometries from one GeoJSON source](https://mapvina.com/mapvina-gl-js/docs/examples/multiple-geometries/)\n\n - [Create a time slider](https://mapvina.com/mapvina-gl-js/docs/examples/timeline-animation/)\n\n - [Display buildings in 3D](https://mapvina.com/mapvina-gl-js/docs/examples/3d-buildings/)\n\n - [Filter symbols by toggling a list](https://mapvina.com/mapvina-gl-js/docs/examples/filter-markers/)",
+        "doc": "Returns `true` if the input values are equal, `false` otherwise. The comparison is strictly typed: values of different runtime types are always considered unequal. Cases where the types are known to be different at parse time are considered invalid and will produce a parse error. Accepts an optional `collator` argument to control locale-dependent string comparisons.\n\n - [Add multiple geometries from one GeoJSON source](https://mapvina.io/github/mapvina-gl-js/docs/examples/multiple-geometries/)\n\n - [Create a time slider](https://mapvina.io/github/mapvina-gl-js/docs/examples/timeline-animation/)\n\n - [Display buildings in 3D](https://mapvina.io/github/mapvina-gl-js/docs/examples/3d-buildings/)\n\n - [Filter symbols by toggling a list](https://mapvina.io/github/mapvina-gl-js/docs/examples/filter-markers/)",
         "example": {
           "syntax": {
             "method": ["value", "value", "collator?"],
@@ -4012,7 +4012,7 @@
         }
       },
       "!=": {
-        "doc": "Returns `true` if the input values are not equal, `false` otherwise. The comparison is strictly typed: values of different runtime types are always considered unequal. Cases where the types are known to be different at parse time are considered invalid and will produce a parse error. Accepts an optional `collator` argument to control locale-dependent string comparisons.\n\n - [Display HTML clusters with custom properties](https://mapvina.com/mapvina-gl-js/docs/examples/cluster-html/)",
+        "doc": "Returns `true` if the input values are not equal, `false` otherwise. The comparison is strictly typed: values of different runtime types are always considered unequal. Cases where the types are known to be different at parse time are considered invalid and will produce a parse error. Accepts an optional `collator` argument to control locale-dependent string comparisons.\n\n - [Display HTML clusters with custom properties](https://mapvina.io/github/mapvina-gl-js/docs/examples/cluster-html/)",
         "example": {
           "syntax": {
             "method": ["value", "value", "collator?"],
@@ -4058,7 +4058,7 @@
         }
       },
       "<": {
-        "doc": "Returns `true` if the first input is strictly less than the second, `false` otherwise. The arguments are required to be either both strings or both numbers; if during evaluation they are not, expression evaluation produces an error. Cases where this constraint is known not to hold at parse time are considered in valid and will produce a parse error. Accepts an optional `collator` argument to control locale-dependent string comparisons.\n\n - [Display HTML clusters with custom properties](https://mapvina.com/mapvina-gl-js/docs/examples/cluster-html/)",
+        "doc": "Returns `true` if the first input is strictly less than the second, `false` otherwise. The arguments are required to be either both strings or both numbers; if during evaluation they are not, expression evaluation produces an error. Cases where this constraint is known not to hold at parse time are considered in valid and will produce a parse error. Accepts an optional `collator` argument to control locale-dependent string comparisons.\n\n - [Display HTML clusters with custom properties](https://mapvina.io/github/mapvina-gl-js/docs/examples/cluster-html/)",
         "example": {
           "syntax": {
             "method": ["value", "value", "collator?"],
@@ -4081,7 +4081,7 @@
         }
       },
       ">=": {
-        "doc": "Returns `true` if the first input is greater than or equal to the second, `false` otherwise. The arguments are required to be either both strings or both numbers; if during evaluation they are not, expression evaluation produces an error. Cases where this constraint is known not to hold at parse time are considered in valid and will produce a parse error. Accepts an optional `collator` argument to control locale-dependent string comparisons.\n\n - [Display HTML clusters with custom properties](https://mapvina.com/mapvina-gl-js/docs/examples/cluster-html/)",
+        "doc": "Returns `true` if the first input is greater than or equal to the second, `false` otherwise. The arguments are required to be either both strings or both numbers; if during evaluation they are not, expression evaluation produces an error. Cases where this constraint is known not to hold at parse time are considered in valid and will produce a parse error. Accepts an optional `collator` argument to control locale-dependent string comparisons.\n\n - [Display HTML clusters with custom properties](https://mapvina.io/github/mapvina-gl-js/docs/examples/cluster-html/)",
         "example": {
           "syntax": {
             "method": ["value", "value", "collator?"],
@@ -4127,7 +4127,7 @@
         }
       },
       "all": {
-        "doc": "Returns `true` if all the inputs are `true`, `false` otherwise. The inputs are evaluated in order, and evaluation is short-circuiting: once an input expression evaluates to `false`, the result is `false` and no further input expressions are evaluated.\n\n - [Display HTML clusters with custom properties](https://mapvina.com/mapvina-gl-js/docs/examples/cluster-html/)",
+        "doc": "Returns `true` if all the inputs are `true`, `false` otherwise. The inputs are evaluated in order, and evaluation is short-circuiting: once an input expression evaluates to `false`, the result is `false` and no further input expressions are evaluated.\n\n - [Display HTML clusters with custom properties](https://mapvina.io/github/mapvina-gl-js/docs/examples/cluster-html/)",
         "example": {
           "syntax": {
             "method": ["boolean", "boolean", "..."],
@@ -4163,7 +4163,7 @@
         }
       },
       "!": {
-        "doc": "Logical negation. Returns `true` if the input is `false`, and `false` if the input is `true`.\n\n - [Create and style clusters](https://mapvina.com/mapvina-gl-js/docs/examples/cluster/)",
+        "doc": "Logical negation. Returns `true` if the input is `false`, and `false` if the input is `true`.\n\n - [Create and style clusters](https://mapvina.io/github/mapvina-gl-js/docs/examples/cluster/)",
         "example": {
           "syntax": {
             "method": ["value", "value", "collator?"],
@@ -4217,7 +4217,7 @@
         }
       },
       "upcase": {
-        "doc": "Returns the input string converted to uppercase. Follows the Unicode Default Case Conversion algorithm and the locale-insensitive case mappings in the Unicode Character Database.\n\n - [Change the case of labels](https://mapvina.com/mapvina-gl-js/docs/examples/change-case-of-labels/)",
+        "doc": "Returns the input string converted to uppercase. Follows the Unicode Default Case Conversion algorithm and the locale-insensitive case mappings in the Unicode Character Database.\n\n - [Change the case of labels](https://mapvina.io/github/mapvina-gl-js/docs/examples/change-case-of-labels/)",
         "example": {
           "syntax": {
             "method": ["string"],
@@ -4235,7 +4235,7 @@
         }
       },
       "downcase": {
-        "doc": "Returns the input string converted to lowercase. Follows the Unicode Default Case Conversion algorithm and the locale-insensitive case mappings in the Unicode Character Database.\n\n - [Change the case of labels](https://mapvina.com/mapvina-gl-js/docs/examples/change-case-of-labels/)",
+        "doc": "Returns the input string converted to lowercase. Follows the Unicode Default Case Conversion algorithm and the locale-insensitive case mappings in the Unicode Character Database.\n\n - [Change the case of labels](https://mapvina.io/github/mapvina-gl-js/docs/examples/change-case-of-labels/)",
         "example": {
           "syntax": {
             "method": ["string"],
@@ -4253,7 +4253,7 @@
         }
       },
       "concat": {
-        "doc": "Returns a `string` consisting of the concatenation of the inputs. Each input is converted to a string as if by `to-string`.\n\n - [Add a generated icon to the map](https://mapvina.com/mapvina-gl-js/docs/examples/add-image-missing-generated/)\n\n - [Create a time slider](https://mapvina.com/mapvina-gl-js/docs/examples/timeline-animation/)\n\n - [Use a fallback image](https://mapvina.com/mapvina-gl-js/docs/examples/fallback-image/)\n\n - [Variable label placement](https://mapvina.com/mapvina-gl-js/docs/examples/variable-label-placement/)",
+        "doc": "Returns a `string` consisting of the concatenation of the inputs. Each input is converted to a string as if by `to-string`.\n\n - [Add a generated icon to the map](https://mapvina.io/github/mapvina-gl-js/docs/examples/add-image-missing-generated/)\n\n - [Create a time slider](https://mapvina.io/github/mapvina-gl-js/docs/examples/timeline-animation/)\n\n - [Use a fallback image](https://mapvina.io/github/mapvina-gl-js/docs/examples/fallback-image/)\n\n - [Variable label placement](https://mapvina.io/github/mapvina-gl-js/docs/examples/variable-label-placement/)",
         "example": {
           "syntax": {
             "method": ["string", "string", "..."],
@@ -4506,8 +4506,8 @@
       "sdk-support": {
         "basic functionality": {
           "js": "2.2.0",
-          "ios": "https://github.com/mapvina/mapvina-native/issues/252",
-          "android": "https://github.com/mapvina/mapvina-native/issues/252"
+          "ios": "https://github.io/github/mapvina/mapvina-native/issues/252",
+          "android": "https://github.io/github/mapvina/mapvina-native/issues/252"
         }
       }
     },
@@ -4519,8 +4519,8 @@
       "sdk-support": {
         "basic functionality": {
           "js": "2.2.0",
-          "ios": "https://github.com/mapvina/mapvina-native/issues/252",
-          "android": "https://github.com/mapvina/mapvina-native/issues/252"
+          "ios": "https://github.io/github/mapvina/mapvina-native/issues/252",
+          "android": "https://github.io/github/mapvina/mapvina-native/issues/252"
         }
       }
     }
@@ -5218,9 +5218,9 @@
           "ios": "2.0.0"
         },
         "data-driven styling": {
-          "js": "https://github.com/mapvina/mapvina-gl-js/issues/1235",
-          "ios": "https://github.com/mapvina/mapvina-native/issues/744",
-          "android": "https://github.com/mapvina/mapvina-native/issues/744"
+          "js": "https://github.io/github/mapvina/mapvina-gl-js/issues/1235",
+          "ios": "https://github.io/github/mapvina/mapvina-native/issues/744",
+          "android": "https://github.io/github/mapvina/mapvina-native/issues/744"
         }
       },
       "expression": {

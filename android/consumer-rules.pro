@@ -1,2 +1,2 @@
--keep class com.mapvina.android.** { *; }
+-keep class io.github.mapvina.android.** { *; }
 -keep class com.kekland.flmln.** { *; }

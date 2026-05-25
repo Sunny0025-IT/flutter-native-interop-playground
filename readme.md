@@ -9,7 +9,7 @@ bazelisk
 clone mapvina-native with submodules at a specific commit: (TODO: maybe there's a better way to do this?)
 
 ```bash
-git clone https://github.com/mapvina/mapvina-native \
+git clone https://github.io/github/mapvina/mapvina-native \
     --filter=blob:none \
     --no-checkout \
     third-party/mapvina-native
